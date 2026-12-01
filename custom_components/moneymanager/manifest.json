@@ -1,6 +1,9 @@
 {
   "domain": "moneymanager",
   "name": "MoneyManager",
+  "categories": [
+    "finance"
+  ],
   "codeowners": [
     "@FaserF"
   ],
@@ -12,7 +15,7 @@
   "loggers": [
     "custom_components.moneymanager"
   ],
+  "quality_scale": "platinum",
   "requirements": [],
-  "version": "1.0.1-dev0",
-  "quality_scale": "platinum"
+  "version": "1.0.1-dev0"
 }

@@ -1,11 +1,13 @@
 # MoneyManager (for Home Assistant)
 
+<!-- ha-marketplace:exclude-start -->
 [![GitHub Release](https://img.shields.io/github/release/FaserF/ha-moneymanager.svg?style=flat-square)](https://github.com/FaserF/ha-moneymanager/releases)
 [![Downloads (Current release)](https://img.shields.io/github/downloads/FaserF/ha-moneymanager/latest/moneymanager.zip?label=Downloads%20(Current%20release)&style=flat-square)](https://github.com/FaserF/ha-moneymanager/releases)
 [![License](https://img.shields.io/github/license/FaserF/ha-moneymanager.svg?style=flat-square)](LICENSE)
 [![hacs](https://img.shields.io/badge/HACS-custom-orange.svg?style=flat-square)](https://hacs.xyz)
 [![Add to Home Assistant](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=moneymanager)
 [![CI Orchestrator](https://github.com/FaserF/ha-moneymanager/actions/workflows/ci-orchestrator.yml/badge.svg)](https://github.com/FaserF/ha-moneymanager/actions/workflows/ci-orchestrator.yml)
+<!-- ha-marketplace:exclude-end -->
 
 A secure and reliable Home Assistant integration for **MoneyManager (Android App - PC Manager feature by Realbyte)**. It communicates locally via direct API requests (no web scraping), provides robust offline caching when the phone app is closed, server connectivity tracking, and on-demand synchronization.
 
@@ -46,11 +48,12 @@ A secure and reliable Home Assistant integration for **MoneyManager (Android App
 
 ---
 
+<!-- ha-marketplace:exclude-start -->
 ## 📦 Installation
 
-### HACS (Recommended)
+### Home Assistant Marketplace (fka HACS) (Recommended)
 
-1. Open **HACS** in Home Assistant.
+1. Open **Home Assistant Marketplace (fka HACS)** in Home Assistant.
 2. Click on the three dots in the top right corner and select **Custom repositories**.
 3. Add `https://github.com/FaserF/ha-moneymanager` with category **Integration**.
 4. Search for **MoneyManager** and click **Download**.
@@ -63,6 +66,7 @@ A secure and reliable Home Assistant integration for **MoneyManager (Android App
 3. Restart Home Assistant.
 
 ---
+<!-- ha-marketplace:exclude-end -->
 
 ## ⚙️ Requirements & Configuration
 
