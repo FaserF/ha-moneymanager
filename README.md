@@ -72,6 +72,7 @@ A secure and reliable Home Assistant integration for **MoneyManager (Android App
 
 > [!IMPORTANT]
 > **MoneyManager Pro / Paid Version Required**: The "PC Manager" local web server is a premium feature included with the Pro / paid version of MoneyManager:
+>
 > - 📱 **Android (Google Play Store)**: [MoneyManager (Remove Ads)](https://play.google.com/store/apps/details?id=com.realbyteapps.moneya)
 > - 🍏 **iOS (Apple App Store)**: [Money Manager Expense & Budget](https://apps.apple.com/app/money-manager-expense-budget/id560481810) (In-App Pro / Premium Purchase)
 >
@@ -102,6 +103,7 @@ A secure and reliable Home Assistant integration for **MoneyManager (Android App
 - **Sync Status**: The `sensor.moneymanager_last_sync` entity records the exact date and time of the last sync and provides `server_connected` in its attributes, which shows whether the PC Manager server is currently reachable.
 
 ### Sensors
+
 - `sensor.moneymanager_last_sync`: Timestamp of the last successful synchronization (includes `server_connected` attribute).
 - **Assets & Balances**:
   - `sensor.moneymanager_total_gross_assets`: Total Gross Assets
@@ -136,9 +138,11 @@ A secure and reliable Home Assistant integration for **MoneyManager (Android App
   - `sensor.moneymanager_account_book`: Account book metadata and category inventory
 
 ### Button
+
 - `button.moneymanager_update_data_now`: Manually triggers synchronization with the smartphone.
 
 ### Services
+
 - `moneymanager.update_data`: Service call to trigger immediate data refresh from the smartphone.
 - `moneymanager.create_entry`: Create a new transaction in MoneyManager (*Expense, Income, or Transfer*). Parameters:
   - `amount`: Number (e.g. `12.50`)
@@ -172,7 +176,6 @@ A secure and reliable Home Assistant integration for **MoneyManager (Android App
 | :--- | :--- | :--- |
 | **Trade Republic (Zinsen & kostenlose ETF-Sparpläne)** | Kompatibel mit Home Assistant Depot- & Cashflow-Sensoren | [Offizielle Geräte-Seite →](https://fabiseitz.de/go/tr) |
 | **Finanzfluss Copilot Dashboard** | Automatische Konto-, Depot- & Freistellungsauftrag-Synchronisation | [Offizielle Geräte-Seite →](https://fabiseitz.de/go/finanzfluss) |
-
 
 ---
 
